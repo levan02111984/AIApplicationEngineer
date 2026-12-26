@@ -53,14 +53,13 @@ namespace RagPipelineDemo.Rag
                         Metadata: meta                      // Lưu bộ metadata đầy đủ
                     ));
 
-                    // Tăng chỉ số chunk lên 1
+                
                     index++;
-                    // Nếu đã chạm tới cuối văn bản thì dừng vòng lặp cắt
+
                     if (start + len >= normalized.Length) break;
                 }
             }
 
-            // Trả về danh sách toàn bộ các chunk đã tạo
             return chunks;
         }
     }
