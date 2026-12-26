@@ -33,7 +33,7 @@ namespace RagPipelineDemo.Rag
 
 
     //Ket qua du lieu tra ve => Co diem de danh gia doan van nao la phu hop nhat voi truy van
-    public sealed record RetrivelResult(
+    public sealed record RetrievalResult(
         DocumentChunk Chunk,
         double VectorScore,
         double KeyworkScore,
